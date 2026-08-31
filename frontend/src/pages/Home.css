@@ -1,0 +1,154 @@
+.home-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #1e3a8a);
+  color: white;
+  font-family: "Segoe UI", sans-serif;
+  text-align: center;
+  position: relative;
+}
+
+
+.top-right {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+}
+
+.login-btn {
+  background: white;
+  color: #1e3a8a;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  background: #2563eb;
+  color: white;
+}
+
+
+.hero-section {
+  padding: 140px 20px 100px 20px;
+}
+
+.hero-section h1 {
+  font-size: 42px;
+  font-weight: 700;
+}
+
+.hero-section span {
+  color: #60a5fa;
+}
+
+.hero-section p {
+  margin-top: 20px;
+  font-size: 18px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  color: #cbd5e1;
+}
+
+.hero-buttons {
+  margin-top: 30px;
+}
+
+.primary-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  margin-right: 15px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.secondary-btn {
+  background: transparent;
+  border: 2px solid #60a5fa;
+  color: #60a5fa;
+  padding: 12px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+
+.about-section {
+  background: #f8fafc;
+  color: #1e293b;
+  padding: 100px 20px;
+}
+
+.about-cards {
+  margin-top: 60px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.about-card {
+  background: white;
+  width: 280px;
+  padding: 30px 20px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  transition: 0.3s;
+}
+
+.about-card:hover {
+  transform: translateY(-8px);
+}
+
+/* Pipeline Section */
+.pipeline-section {
+  background: #0f172a;
+  padding: 100px 20px;
+}
+
+.pipeline-section h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.pipeline-subtext {
+  color: #94a3b8;
+  max-width: 600px;
+  margin: 0 auto 60px auto;
+}
+
+.pipeline-steps {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.step {
+  background: #1e293b;
+  width: 220px;
+  padding: 25px;
+  border-radius: 14px;
+  transition: 0.3s;
+}
+
+.step:hover {
+  transform: translateY(-8px);
+  background: #334155;
+}
+
+.step-number {
+  background: #2563eb;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  margin: 0 auto 15px auto;
+}
